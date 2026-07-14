@@ -1,0 +1,775 @@
+/* ===================================================
+   A SMALL APOLOGY
+   Premium Apple Inspired UI
+   Part 2A
+=================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+--bg:#f6f7fb;
+--card:rgba(255,255,255,.72);
+
+--text:#1d1d1f;
+--sub:#6e6e73;
+
+--primary:#4A90E2;
+
+--radius:34px;
+
+--shadow:
+0 20px 60px rgba(0,0,0,.10);
+
+--transition:
+.65s cubic-bezier(.22,1,.36,1);
+
+}
+
+*{
+
+margin:0;
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Inter',sans-serif;
+
+background:
+linear-gradient(
+180deg,
+#fbfcff 0%,
+#f2f5ff 100%);
+
+overflow:hidden;
+
+color:var(--text);
+
+height:100vh;
+
+}
+
+/* ===================
+Background Glow
+=================== */
+
+.bg-glow{
+
+position:fixed;
+
+width:700px;
+height:700px;
+
+left:-220px;
+top:-260px;
+
+border-radius:50%;
+
+background:#88b9ff33;
+
+filter:blur(140px);
+
+z-index:-3;
+
+animation:
+floatGlow 14s ease-in-out infinite;
+
+}
+
+.bg-glow2{
+
+position:fixed;
+
+width:600px;
+height:600px;
+
+right:-180px;
+bottom:-220px;
+
+border-radius:50%;
+
+background:#ffd7ef55;
+
+filter:blur(150px);
+
+z-index:-3;
+
+animation:
+floatGlow2 18s ease-in-out infinite;
+
+}
+
+@keyframes floatGlow{
+
+50%{
+
+transform:
+translateY(60px)
+translateX(80px)
+scale(1.12);
+
+}
+
+}
+
+@keyframes floatGlow2{
+
+50%{
+
+transform:
+translateY(-70px)
+translateX(-60px)
+scale(1.08);
+
+}
+
+}
+
+/* ===================
+Loader
+=================== */
+
+#loader{
+
+position:fixed;
+
+inset:0;
+
+background:white;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+z-index:99999;
+
+transition:1s;
+
+}
+
+.loader-content{
+
+text-align:center;
+
+animation:
+loaderFade 1.2s ease;
+
+}
+
+.loader-flower{
+
+font-size:90px;
+
+animation:
+
+loaderSpin 6s linear infinite,
+
+loaderFloat 3s ease-in-out infinite;
+
+}
+
+.loader-content h2{
+
+margin-top:25px;
+
+font-size:38px;
+
+font-weight:700;
+
+letter-spacing:-1px;
+
+}
+
+.loader-content p{
+
+margin-top:12px;
+
+color:#777;
+
+font-size:18px;
+
+}
+
+@keyframes loaderSpin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+@keyframes loaderFloat{
+
+50%{
+
+transform:
+translateY(-14px);
+
+}
+
+}
+
+@keyframes loaderFade{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+/* ===================
+Particles
+=================== */
+
+#particles{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-2;
+
+}
+
+.particle{
+
+position:absolute;
+
+width:8px;
+height:8px;
+
+border-radius:50%;
+
+background:
+rgba(255,255,255,.9);
+
+filter:blur(.5px);
+
+animation:
+particleMove linear infinite;
+
+}
+
+@keyframes particleMove{
+
+0%{
+
+transform:
+translateY(110vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-10vh)
+translateX(60px);
+
+opacity:0;
+
+}
+
+}
+
+/* ===================
+Screens
+=================== */
+
+.screen{
+
+position:absolute;
+
+inset:0;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:28px;
+
+opacity:0;
+
+visibility:hidden;
+
+transform:
+translateY(25px)
+scale(.98);
+
+transition:
+all .8s ease;
+
+}
+
+.screen.active{
+
+opacity:1;
+
+visibility:visible;
+
+transform:
+translateY(0)
+scale(1);
+
+}
+
+/* ===================
+Container
+=================== */
+
+.container{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+}
+
+/* ===================
+Premium Card
+=================== */
+
+.card{
+
+width:min(760px,100%);
+
+padding:60px;
+
+border-radius:34px;
+
+background:
+
+rgba(255,255,255,.70);
+
+backdrop-filter:
+
+blur(30px);
+
+border:
+
+1px solid rgba(255,255,255,.5);
+
+box-shadow:
+
+0 30px 80px rgba(0,0,0,.08);
+
+text-align:center;
+
+transition:var(--transition);
+
+}/* ===================================================
+   PART 2B
+   Typography, Buttons, Flower, Ending & Responsive
+=================================================== */
+
+/* ---------- Typography ---------- */
+
+h1{
+
+font-size:48px;
+
+font-weight:700;
+
+letter-spacing:-1.5px;
+
+margin-bottom:18px;
+
+}
+
+.subtitle{
+
+font-size:20px;
+
+line-height:1.9;
+
+color:var(--sub);
+
+max-width:560px;
+
+margin:0 auto 45px;
+
+}
+
+.thank-you{
+
+font-size:19px;
+
+line-height:2;
+
+color:var(--sub);
+
+max-width:580px;
+
+margin:auto;
+
+}
+
+/* ---------- Buttons ---------- */
+
+.button-row{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+margin-top:45px;
+
+}
+
+.btn{
+
+padding:18px 42px;
+
+border:none;
+
+border-radius:999px;
+
+background:linear-gradient(
+135deg,
+#5da8ff,
+#3f86f5);
+
+color:white;
+
+font-size:17px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:all .35s ease;
+
+box-shadow:
+0 18px 40px rgba(63,134,245,.25);
+
+}
+
+.btn:hover{
+
+transform:
+translateY(-4px)
+scale(1.03);
+
+box-shadow:
+0 25px 50px rgba(63,134,245,.35);
+
+}
+
+.btn:active{
+
+transform:scale(.97);
+
+}
+
+.btn.secondary{
+
+background:white;
+
+color:#3f86f5;
+
+border:1px solid #d9e8ff;
+
+box-shadow:none;
+
+}
+
+/* ---------- Flower ---------- */
+
+.flower-box{
+
+display:flex;
+
+justify-content:center;
+
+margin-bottom:40px;
+
+}
+
+.flower-bloom{
+
+position:relative;
+
+width:180px;
+height:180px;
+
+animation:
+floatFlower 5s ease-in-out infinite;
+
+}
+
+@keyframes floatFlower{
+
+0%,100%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-16px);
+
+}
+
+}
+
+.petal{
+
+position:absolute;
+
+width:72px;
+height:108px;
+
+left:54px;
+top:16px;
+
+border-radius:60% 60% 50% 50%;
+
+background:linear-gradient(
+180deg,
+#ffffff,
+#ffe7f1);
+
+transform-origin:bottom center;
+
+transition:1s cubic-bezier(.22,1,.36,1);
+
+box-shadow:
+0 8px 22px rgba(0,0,0,.08);
+
+}
+
+.p1{transform:rotate(0deg) translateY(-34px);}
+.p2{transform:rotate(60deg) translateY(-34px);}
+.p3{transform:rotate(120deg) translateY(-34px);}
+.p4{transform:rotate(180deg) translateY(-34px);}
+.p5{transform:rotate(240deg) translateY(-34px);}
+.p6{transform:rotate(300deg) translateY(-34px);}
+
+.center{
+
+position:absolute;
+
+left:63px;
+top:63px;
+
+width:54px;
+height:54px;
+
+border-radius:50%;
+
+background:
+radial-gradient(circle,#ffe37a,#f6b43a);
+
+box-shadow:
+0 0 40px rgba(255,214,10,.45);
+
+z-index:10;
+
+transition:1s;
+
+}
+
+.flower-bloom.bloom .petal{
+
+transform:scale(1.14);
+
+}
+
+.flower-bloom.bloom .center{
+
+transform:scale(1.2);
+
+box-shadow:
+0 0 70px rgba(255,214,10,.7);
+
+}
+
+/* ---------- Typewriter ---------- */
+
+.typewriter{
+
+font-size:18px;
+
+line-height:2;
+
+color:#555;
+
+text-align:left;
+
+white-space:pre-line;
+
+max-width:600px;
+
+margin:auto;
+
+min-height:260px;
+
+}
+
+/* ---------- Final Flower ---------- */
+
+.final-flower,
+.mini-flower{
+
+font-size:90px;
+
+margin-bottom:25px;
+
+animation:
+floatFlower 5s ease-in-out infinite;
+
+}
+
+/* ---------- Music Button ---------- */
+
+.music-btn{
+
+position:fixed;
+
+right:30px;
+bottom:30px;
+
+width:58px;
+height:58px;
+
+border:none;
+
+border-radius:50%;
+
+background:
+rgba(255,255,255,.8);
+
+backdrop-filter:blur(18px);
+
+font-size:22px;
+
+cursor:pointer;
+
+box-shadow:
+0 15px 40px rgba(0,0,0,.12);
+
+transition:.3s;
+
+z-index:1000;
+
+}
+
+.music-btn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:768px){
+
+.card{
+    padding:35px 24px;
+}
+
+h1{
+    font-size:34px;
+}
+
+.subtitle{
+    font-size:17px;
+}
+
+.typewriter{
+    font-size:16px;
+}
+
+.btn{
+    width:100%;
+}
+
+.button-row{
+    flex-direction:column;
+}
+
+.flower-bloom{
+    transform:scale(.85);
+}
+
+.music-btn{
+    right:18px;
+    bottom:18px;
+}
+}
+#laterBtn{
+    position:relative;
+    transition:all 0.8s ease;
+}
+
+#yesBtn{
+    transition:all 0.8s ease;
+}
+
+.moveUp{
+    transform:translateY(-120px);
+}
+
+.moveTopLeft{
+    transform:translate(-170px,-120px);
+}
+
+.moveBottomRight{
+    transform:translate(170px,120px);
+}
+
+.disappear{
+    transform:scale(0);
+    opacity:0;
+}
+
+.yesCenter{
+    transform:translateX(120px) scale(1.15);
+}
+

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Small Apology 🌸</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+        LOADING SCREEN
+========================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-flower">
+            🌸
+        </div>
+
+        <h2>A Small Apology</h2>
+
+        <p>Preparing something heartfelt...</p>
+
+    </div>
+
+</div>
+
+<!-- Background -->
+
+<div class="bg-glow"></div>
+
+<div class="bg-glow2"></div>
+
+<div id="particles"></div>
+
+<!-- =========================
+        WELCOME SCREEN
+========================== -->
+
+<section
+class="screen active"
+id="welcome">
+
+<div class="container">
+
+<div class="card">
+
+<h1>
+
+A Small Apology
+
+</h1>
+
+<p class="subtitle">
+
+Hi. Thank you for taking a moment to open this. There's something I've wanted to say, and I truly appreciate you giving me the chance to say it.
+
+</p>
+
+<button
+class="btn"
+onclick="goToFlower()">
+
+Open
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+        FLOWER SCREEN
+========================== -->
+
+<section
+class="screen"
+id="flowerPage">
+
+<div class="container">
+
+<div class="card">
+
+<div class="flower-box">
+
+<div
+class="flower-bloom"
+id="flower">
+
+<div class="petal p1"></div>
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p5"></div>
+<div class="petal p6"></div>
+
+<div class="center"></div>
+
+</div>
+
+</div>
+
+<h1>
+
+Before I say anything...
+
+</h1>
+
+<p class="subtitle">
+
+I'd simply like to offer you this flower
+as a small gesture of apology.
+
+</p>
+
+<div class="apology-icon">
+    🌸
+</div>
+
+
+<div class="button-row">
+
+<button
+class="btn"
+id="yesBtn"
+onclick="acceptFlower()">
+
+Yes 🌸
+
+</button>
+
+<button
+class="btn secondary"
+id="laterBtn"
+onclick="laterClicked()">
+
+Maybe Later
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+        LETTER SCREEN
+========================== -->
+
+<section
+class="screen"
+id="letterPage">
+
+<div class="container">
+
+<div class="card">
+
+<h1>
+something i couldn't leave unsaid....
+
+</h1>
+
+<div
+id="letter"
+class="typewriter">
+
+</div>
+
+<div
+class="button-row">
+
+<button
+class="btn"
+onclick="showEnding()">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section><!-- =========================
+        ENDING SCREEN
+========================== -->
+
+<section
+class="screen"
+id="endPage">
+
+<div class="container">
+
+<div class="card ending-card">
+
+<div class="final-flower">
+🌸
+</div>
+
+<h1>
+
+Thank You 🌸
+
+</h1>
+
+<p class="thank-you">
+
+Thank you for taking the time to read my apology. I didn't create this expecting anything in return—I simply wanted to express how genuinely sorry I am.
+
+<br><br>
+
+I didn't make this expecting
+anything in return.
+
+I only wanted to sincerely
+apologize.
+
+<br><br>
+
+I hope your days are filled
+with happiness, peace,
+and countless reasons to smile.
+
+</p>
+
+<button
+class="btn"
+onclick="showFinalMessage()">
+
+Finish
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+      HIDDEN FINAL MESSAGE
+========================== -->
+
+<section
+class="screen"
+id="finalPage">
+
+<div class="container">
+
+<div class="card">
+
+<div class="mini-flower">
+
+🌼
+
+</div>
+
+<h1>
+
+One Last Thing...
+
+</h1>
+
+<p class="thank-you">
+
+Thank you for giving me the space to reach out.I love having you in my life and i always want to be there to support you.I am so incredibly sorry for taking my frustration out on you the other day.I comletely lost my peace of mind and you did not deserve that at all. It kills me to think i hurted you 😖. Please make sure you are taking care of yourself, eating well and getting proper rest.I am always here as a loyal friend whenever you need me. Thank you Grizzy for being such an amazing part of my world 🌸
+
+<br><br>
+
+Thank you
+for giving me some wonderful moments.
+🌸
+
+</p>
+
+<button
+class="btn"
+
+onclick="restartWebsite()">
+
+Back To Start
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+       MUSIC BUTTON
+========================== -->
+
+<button
+id="musicToggle"
+class="music-btn"
+title="Music">
+
+🎵
+
+</button>
+
+<!-- Optional Music -->
+
+<audio
+id="bgMusic"
+loop>
+
+<source
+src="assets/music.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
